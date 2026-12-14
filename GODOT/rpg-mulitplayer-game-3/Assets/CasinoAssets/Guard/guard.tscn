@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://txnqstg3l3t7"]
+
+[ext_resource type="PackedScene" uid="uid://dgjfdo6llxmpp" path="res://Assets/CasinoAssets/Guard/guard.glb" id="1_03af7"]
+[ext_resource type="Script" uid="uid://vn1062gynypi" path="res://Assets/CasinoAssets/Guard/guard.gd" id="2_e5vbn"]
+
+[node name="guard" unique_id=1893066932 instance=ExtResource("1_03af7")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0, 0)
+script = ExtResource("2_e5vbn")
+
+[node name="AnimationPlayer" parent="." index="5" unique_id=1772149585]
+autoplay = &"Idle"

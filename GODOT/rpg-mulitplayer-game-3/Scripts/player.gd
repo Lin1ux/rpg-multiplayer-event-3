@@ -201,6 +201,9 @@ func checkInteracting(delta: float):
 		interactLabel.text = interactCollider.getInteractionText()
 		if not interactLabel.text.is_empty():
 			alpha = 1.0
+	elif interactCollider is Wheelspin:
+		print("Wheel Spin")
+		interactLabel.text = interactCollider.getInteractionText()
 	elif Input.is_action_just_pressed("interact"):
 		var newSnowman = SNOWMAN_SCENE.instantiate()
 		get_tree().current_scene.add_child(newSnowman)
