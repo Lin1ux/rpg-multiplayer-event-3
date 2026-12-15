@@ -173,7 +173,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02430942, -0.7691827, 0.25
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
 
 [node name="Building_Ceiling2" parent="ArcadeBuilding" unique_id=1752983263 instance=ExtResource("4_12jfq")]
-transform = Transform3D(-0.0073916675, 0, -0.9999727, 0, 1, 0, 0.9999727, 0, -0.0073916675, 15.2221155, 3.7952166, 14.6829405)
+transform = Transform3D(-0.0073916675, 0, -0.9999727, 0, 1, 0, 0.9999727, 0, -0.0073916675, 15.204284, 3.8229618, 14.678128)
 
 [node name="Foundation2" type="MeshInstance3D" parent="ArcadeBuilding" unique_id=1853739686]
 transform = Transform3D(5.2, 0, 0, 0, 2.1, 0, 0, 0, 1.1, 0, 5, 0)
@@ -611,6 +611,29 @@ transform = Transform3D(-3.059797e-07, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 
 [node name="Building_Lamp6" parent="CasinoBuilding4" unique_id=1667206837 instance=ExtResource("11_827co")]
 transform = Transform3D(-3.059797e-07, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 3.059797e-07, 1.3374798e-14, 7.0139513, 3.797916, -7.7690096)
 
+[node name="guard" parent="CasinoBuilding4" unique_id=1893066932 node_paths=PackedStringArray("player", "boxContainer") instance=ExtResource("29_mp1t7")]
+transform = Transform3D(1.292255, 0, 0.14169243, 0, 1.3, 0, -0.14169243, 0, 1.292255, -2.4317179, 2.3841858e-07, 1.74926)
+player = NodePath("../../Player")
+boxContainer = NodePath("../../ProjectileContainer")
+
+[node name="guard2" parent="CasinoBuilding4" unique_id=572668568 node_paths=PackedStringArray("player", "boxContainer") instance=ExtResource("29_mp1t7")]
+transform = Transform3D(1.292255, 0, 0.14169243, 0, 1.3, 0, -0.14169243, 0, 1.292255, 2.27032, 2.3841858e-07, 1.7492609)
+player = NodePath("../../Player")
+boxContainer = NodePath("../../ProjectileContainer")
+
+[node name="guard3" parent="CasinoBuilding4" unique_id=1319216707 node_paths=PackedStringArray("player", "boxContainer") instance=ExtResource("29_mp1t7")]
+transform = Transform3D(-0.16734003, 0, -1.2891849, 0, 1.3, 0, 1.2891849, 0, -0.16734003, 7.7290525, 1.0575962, -7.6083593)
+player = NodePath("../../Player")
+boxContainer = NodePath("../../ProjectileContainer")
+
+[node name="guard4" parent="CasinoBuilding4" unique_id=231800423 node_paths=PackedStringArray("player", "boxContainer") instance=ExtResource("29_mp1t7")]
+transform = Transform3D(1.299796, 0, 0.023042751, 0, 1.3, 0, -0.023042751, 0, 1.299796, -0.43715668, 1.0575962, -15.2672205)
+player = NodePath("../../Player")
+boxContainer = NodePath("../../ProjectileContainer")
+
+[node name="WheelSpin" parent="CasinoBuilding4" unique_id=2024974717 instance=ExtResource("30_7rv7f")]
+transform = Transform3D(2.2594085, 0, -0.11464487, 0, 2.2623153, 0, 0.11464487, 0, 2.2594085, 0.2860813, 1.2233052, -5.9826975)
+
 [node name="Player" parent="." unique_id=37705661 node_paths=PackedStringArray("start_point") instance=ExtResource("2_k1whg")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1, -13.44236)
 start_point = NodePath("start_point")
@@ -936,8 +959,4 @@ transform = Transform3D(0.31334966, 0, 0.94963783, 0, 1, 0, -0.94963783, 0, 0.31
 [node name="Pins" parent="." unique_id=660414019 instance=ExtResource("25_tgfwc")]
 transform = Transform3D(0.28284273, 0, 0.28284273, 0, 0.4, 0, -0.28284273, 0, 0.28284273, -12.592561, 0.53717446, -27.605345)
 
-[node name="guard" parent="." unique_id=1893066932 instance=ExtResource("29_mp1t7")]
-transform = Transform3D(-0.14169271, 0, 1.292255, 0, 1.3, 0, -1.292255, 0, -0.14169271, -13.25074, 1.0000002, -12.568282)
-
-[node name="WheelSpin" parent="." unique_id=2024974717 instance=ExtResource("30_7rv7f")]
-transform = Transform3D(0.11464438, 0, 2.2594085, 0, 2.2623153, 0, -2.2594085, 0, 0.11464438, -20.982698, 2.2233052, -15.286079)
+[node name="ProjectileContainer" type="Node3D" parent="." unique_id=637241475]
